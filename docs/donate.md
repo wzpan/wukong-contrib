@@ -69,7 +69,7 @@
 | 王梓璇 | 101 | 2024-7-16 | |
 | *滋 | 108 | 2025-8-9 | |
 | s*p | 100 | 2025-9-4 | 主机优惠 www.haozhuji.net | 
-| Infistar 无限星河AI | 100 | 2026-12-4 | <img width="1200" height="200" alt="Infistar" src="https://github.com/user-attachments/assets/f9a6a2d7-39e9-4b66-9d90-a8d1a6c48fd5" /><br/> [Infistar 无限星河AI](https://www.infistar.cc/register?aff=EFFMPLM3&ref_source=link)：Claude/GPT/Grok/DeepSeek 官方价的零头：低至 0.1 折，注册送 ¥5 |
+| Infistar 无限星河AI | 100 | 2026-12-4 | <img width="1200" alt="Infistar" src="https://github.com/user-attachments/assets/f9a6a2d7-39e9-4b66-9d90-a8d1a6c48fd5" /><br/> [Infistar 无限星河AI](https://www.infistar.cc/register?aff=EFFMPLM3&ref_source=link)：Claude/GPT/Grok/DeepSeek 官方价的零头：低至 0.1 折，注册送 ¥5 |
 
 > 部分捐赠者来自 [dingdang-robot](https://github.com/dingdang-robot/dingdang-robot) 项目。由于 [dingdang-robot](https://github.com/dingdang-robot/dingdang-robot) 已停止维护，捐赠者名单一并迁移到这个站点。
 
